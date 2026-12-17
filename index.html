@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#091c29">
+  <meta name="theme-color" content="#0b111c">
   <meta name="description" content="Jason — интерактивное демо приложения для управления личными финансами на вымышленных данных.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Jason — Portfolio Demo | IS Dev Lab</title>
@@ -11,42 +11,61 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-  <header class="top wrap">
-    <a class="brand" href="./index.html"><img src="./icons/192.png" alt="" width="42" height="42"><span>Jason<small>IS Dev Lab</small></span></a>
-    <nav aria-label="Навигация"><a href="#about">О проекте</a><a href="#workflow">Возможности</a><a class="button small" href="./app.html">Открыть демо</a></nav>
+<body id="jason-portfolio">
+  <header class="jp-header">
+    <div class="jp-wrap jp-header-inner">
+      <a class="jp-brand" href="#about"><img src="./icons/192.png" alt="" width="36" height="36"><span><span class="jp-brand-name">Jason</span><span class="jp-brand-small">IS DEV LAB</span></span></a>
+      <nav class="jp-links" aria-label="Разделы страницы"><a href="#about">О проекте</a><a href="#workflow">Возможности</a><a href="#engineering">Инженерия</a></nav>
+      <a class="jp-header-open" href="./app.html">Открыть демо ↗</a>
+    </div>
   </header>
-  <main>
-    <section class="hero wrap" id="about">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> Интерактивная демонстрация</p>
-        <h1>Личные финансы.<br> Бюджет.<br><em>Свобода выбора.</em></h1>
-        <p class="intro">Я создал Jason, чтобы понимать, куда уходят деньги, управлять бюджетом и заранее оценивать последствия финансовых решений. Сложность — внутри, простота — снаружи, точность — всегда.</p>
-        <a class="button large" href="./app.html">Запустить Jason <span aria-hidden="true">↗</span></a>
-        <p class="safe">Все счета, суммы и операции в демоверсии вымышлены. Регистрация не требуется. Данные хранятся локально в браузере.</p>
-        <div class="platforms"><span>Веб-демо / PWA</span><span>Android и Windows</span><span>Local-first</span></div>
+  <main class="jp-wrap">
+    <section class="jp-hero" id="about">
+      <div>
+        <div class="jp-label">PERSONAL FINANCE</div>
+        <h1>Финансы под контролем.<br><span class="jp-highlight">Решения с пониманием.</span></h1>
+        <p class="jp-lead">Jason — приложение для управления личными финансами, анализа расходов и моделирования финансовых решений.</p>
+        <p class="jp-lead">Создано для повседневной жизни, чтобы не только понимать, куда уходят деньги, но и планировать, что можно себе позволить.</p>
+        <div class="jp-buttons"><a class="jp-primary" href="./app.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 5 12 7-12 7z"/></svg> Запустить Jason</a><a class="jp-secondary" href="#workflow">Возможности</a></div>
+        <div class="jp-note">Без регистрации. Только вымышленные данные.<br>Демо не имеет доступа к реальным финансам.</div>
+        <div class="jp-platforms"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg> Android</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg> Windows</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> Web Demo</span></div>
       </div>
-      <div class="preview">
-        <div class="preview-head"><div class="dots"><i></i><i></i><i></i></div><span>Jason · живое демо</span><a href="./app.html" aria-label="Открыть приложение полностью">↗</a></div>
+      <div class="jp-preview" aria-label="Интерактивная демонстрация Jason">
+        <div class="jp-preview-head"><span><span class="jp-dot"></span>Jason · Personal Finance</span><span>Web Demo</span></div>
         <iframe src="./app.html" title="Интерактивная демонстрация Jason" loading="eager"></iframe>
-        <div class="preview-foot"><span>Демо-бюджет</span><a href="./app.html">Открыть на весь экран ↗</a></div>
+        <div class="jp-preview-foot"><span>Демо-бюджет</span><a href="./app.html">Открыть на весь экран ↗</a></div>
       </div>
     </section>
-    <section id="workflow" class="wrap section">
-      <div class="section-title"><h2>От расходов до финансовых решений</h2><p>Попробуйте весь сценарий в приложении.</p></div>
-      <div class="steps">
-        <article><span class="step-icon" aria-hidden="true">＋</span><h3>Quick — контроль</h3><p>Добавьте покупку или смешанный чек, распределите расходы по категориям и проверьте остаток.</p></article>
-        <article><span class="step-icon" aria-hidden="true">▤</span><h3>Advanced — понимание</h3><p>Откройте счета, историю операций и бюджет. Посмотрите, как изменяются итоговые показатели.</p></article>
-        <article><span class="step-icon" aria-hidden="true">↗</span><h3>What-if — моделирование</h3><p>Сравните гипотетические сценарии и оцените последствия решений без изменений фактических операций.</p></article>
+    <section class="jp-section" id="workflow">
+      <h2>От контроля расходов до финансовых решений</h2>
+      <p class="jp-section-intro">Три режима помогают двигаться от ежедневного учёта к пониманию бюджета и оценке возможных решений.</p>
+      <div class="jp-features">
+        <article class="jp-feature"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 10-12h-7z"/></svg></div><span class="jp-mode-name">Quick — контроль</span><h3>Записать покупку</h3><p>Быстро добавить расход, разделить смешанный чек по категориям и проверить остаток.</p></article>
+        <article class="jp-feature"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 3a9 9 0 1 0 10 10H11z"/><path d="M15 3a7 7 0 0 1 6 6h-6z"/></svg></div><span class="jp-mode-name">Advanced — понимание</span><h3>Увидеть всю картину</h3><p>Анализировать бюджет, счета, историю операций и финансовые обязательства.</p></article>
+        <article class="jp-feature"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10M18 7c0 6-7 6-12 6"/></svg></div><span class="jp-mode-name">What-if — моделирование</span><h3>Проверить решение</h3><p>Смоделировать крупную покупку и оценить последствия без изменения фактических операций.</p></article>
       </div>
     </section>
-    <section class="wrap section story">
-      <div><p class="eyebrow">Мой вклад</p><h2>От собственной задачи до работающего продукта</h2><p>Я определял требования, проектировал финансовые сценарии, согласовывал интерфейс, тестировал и принимал релизы. Код создавался с помощью ИИ как инструмента разработки.</p></div>
-      <div class="validation"><h3>Как проверял приложение</h3><p>Проверял расчёты остатков, бюджет, смешанные чеки, сценарии What-if и сохранность данных. Веб-демо изолировано от нативной SQLite, реальных резервных копий и синхронизации.</p><div class="tech"><span>JavaScript</span><span>HTML / CSS</span><span>Service Worker</span><span>LocalStorage</span><span>SQLite · основной продукт</span><span>Playwright</span></div></div>
+    <section class="jp-section" id="engineering">
+      <h2>Инженерия продукта</h2>
+      <p class="jp-section-intro">Jason — существующий кроссплатформенный проект, а не только браузерный макет.</p>
+      <div class="jp-eng-grid">
+        <div class="jp-eng-item"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><div><h3>Кроссплатформенная разработка</h3><p>Основное приложение для Android и Windows, отдельное веб-демо для портфолио.</p></div></div>
+        <div class="jp-eng-item"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 2 4 3 8 3s8-1 8-3V5M4 12c0 2 4 3 8 3s8-1 8-3"/></svg></div><div><h3>Local-first архитектура</h3><p>Локальное хранение на SQLite в основном продукте. Веб-демо использует изолированное хранилище браузера.</p></div></div>
+        <div class="jp-eng-item"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3>Сохранность данных</h3><p>Резервное копирование, восстановление, синхронизация и проверка совместимости обновлений.</p></div></div>
+        <div class="jp-eng-item"><div class="jp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M6 7v10M18 17v-5c0-4-3-7-7-7m0 0 3-3m-3 3 3 3"/></svg></div><div><h3>Жизненный цикл разработки</h3><p>Разделение тестовых и Production-веток, браузерные проверки, CI/CD и контроль релизов.</p></div></div>
+      </div>
+      <div class="jp-stack" aria-label="Стек проекта"><span class="jp-tech">JavaScript</span><span class="jp-tech">HTML / CSS</span><span class="jp-tech">Java</span><span class="jp-tech">SQLite</span><span class="jp-tech">Tauri</span><span class="jp-tech">Rust</span><span class="jp-tech">GitHub Actions</span><span class="jp-tech">Playwright</span></div>
     </section>
-    <section class="wrap final-cta"><div><h2>Попробуйте сами</h2><p>Работайте с примером, а затем восстановите исходный сценарий в меню приложения.</p></div><a class="button large" href="./app.html">Открыть приложение ↗</a></section>
+    <section class="jp-section">
+      <h2>От собственной задачи до работающего продукта</h2>
+      <div class="jp-ownership">
+        <article class="jp-owner-block"><h3>Мой вклад</h3><p>Jason вырос из моей потребности в управлении личными финансами. Я определяю требования, проектирую функциональность и пользовательские сценарии, организую разработку, тестирование и выпуск релизов. ИИ использую как инструмент разработки.</p></article>
+        <article class="jp-owner-block"><h3>Как проверял приложение</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6"/></svg>Расчёты остатков, бюджета и смешанных чеков</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6"/></svg>Сценарии What-if и изоляция данных</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6"/></svg>Браузерные тесты и физическая приёмка Android</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6"/></svg>Сборки, резервирование и проверка релизов</li></ul></article>
+      </div>
+    </section>
+    <section class="jp-close"><div><h2>Попробуйте Jason сами</h2><p>Добавьте синтетическую покупку, проверьте бюджет и смоделируйте своё решение. Исходный демо-сценарий можно восстановить в меню приложения.</p></div><a class="jp-primary" href="./app.html">Открыть приложение ↗</a></section>
   </main>
-  <footer class="wrap"><span>Jason · IS Dev Lab</span><span>Portfolio Demo — только вымышленные данные</span></footer>
+  <footer class="jp-wrap jp-footer"><span>Jason · IS Dev Lab</span><span>Портфолио · Только вымышленные данные</span></footer>
   <script src="./landing.js"></script>
 </body>
 </html>
