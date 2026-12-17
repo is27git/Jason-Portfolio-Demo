@@ -1,0 +1,6 @@
+PASS syntax of inline scripts and 11 JavaScript files
+PASS isolated namespace, existing data and reset
+PASS scenario arithmetic: 6 transactions, income 65000, expense 21700, balance 87300, budget 35000
+PASS no unscoped storage, native bridge, import/restore UI or known personal markers
+PASS PWA cache inventory, scope, manifest and linked local assets (static)
+STATIC GATE: PASS; browser/PWA runtime NOT RUN (Chromium executable unavailable).

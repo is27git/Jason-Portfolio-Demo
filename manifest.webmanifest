@@ -1,0 +1,23 @@
+{
+  "name": "Jason Demo — Personal Finance",
+  "short_name": "Jason Demo",
+  "id": "./",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101d22",
+  "theme_color": "#147f73",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icons/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
