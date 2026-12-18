@@ -1,4 +1,12 @@
-# Jason — Portfolio Demo (candidate, 17.12.2026)
+# Jason — Portfolio Demo
+
+[Открыть интерактивное демо](https://is27git.github.io/Jason-Portfolio-Demo/) · [Видео V3 · 1:03](https://is27git.github.io/Jason-Portfolio-Demo/Jason-Portfolio-Demo-v3.mp4)
+
+## Контрольная точка 18.12.2026
+
+Витрина опубликована отдельно от основного приложения, оформление и видеоролик V3 приняты владельцем. Видео демонстрирует смешанный чек, бюджет и What-if на вымышленных данных; фактический учёт не изменяется при симуляции. `Jason-Portfolio-Demo-v3.mp4`: 900 × 2000, H.264/AAC, 30 fps, 62.867 с, 4 934 822 байта; SHA-256 `61af75bb555350a6a331d0b8191e5f08b675821b294532b04b12afd52bf0b800`. Видео не входит в offline precache. Расширенные mobile/offline проверки остаются открытыми в [#40](https://github.com/is27git/FinanceTracker/issues/40). Production не изменён.
+
+## Историческая точка кандидата
 
 Отдельная демонстрация IS Dev Lab на базе действующего интерфейса Jason. **Не Production, не публичный релиз и не Android APK.** Владелец согласовал подготовку, публикация ожидает отдельного разрешения.
 
