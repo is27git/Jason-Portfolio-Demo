@@ -81,3 +81,21 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
 #jason-portfolio .jp-video{display:block;width:100%;height:auto;aspect-ratio:9/20;max-width:300px;justify-self:center;border:1px solid #344d56;border-radius:14px;background:#0d1620;box-shadow:0 12px 40px #0005}
 #jason-portfolio .jp-video:focus-visible{outline:2px solid var(--jp-accent);outline-offset:3px}
 @media(max-width:700px){#jason-portfolio .jp-video-section{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+/* Portfolio author and related project — landing only. */
+#jason-portfolio .jp-related{margin-block:0 36px}
+#jason-portfolio .jp-related h2{font-size:clamp(20px,2.4vw,27px);margin-bottom:15px}
+#jason-portfolio .jp-related-link{display:flex;align-items:center;gap:14px;padding:17px 19px;border:1px solid var(--jp-border);border-radius:13px;background:var(--jp-panel)}
+#jason-portfolio .jp-related-link:hover{border-color:var(--jp-accent)}
+#jason-portfolio .jp-related-icon{display:grid;place-items:center;flex:0 0 46px;height:46px;color:var(--jp-accent);background:var(--jp-dim);border-radius:10px}
+#jason-portfolio .jp-related-icon svg{width:24px;height:24px}
+#jason-portfolio .jp-related-text{display:grid;min-width:0;gap:3px;flex:1}
+#jason-portfolio .jp-related-text strong{font-size:17px}
+#jason-portfolio .jp-related-text span{font-size:14px;color:var(--jp-muted)}
+#jason-portfolio .jp-related-arrow{flex:none;color:var(--jp-accent);font-size:20px}
+#jason-portfolio .jp-footer-author{display:grid;gap:4px;font-size:14px}
+#jason-portfolio .jp-footer-author strong{font-size:16px;color:var(--jp-text)}
+#jason-portfolio .jp-footer-contacts{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:3px}
+#jason-portfolio .jp-footer-contacts a{color:var(--jp-accent)}
+#jason-portfolio .jp-footer-project{font-size:12px;line-height:1.55;text-align:right}
+@media(max-width:700px){#jason-portfolio .jp-footer-project{text-align:left;flex-basis:100%}#jason-portfolio .jp-related-link{padding:14px;gap:12px}}

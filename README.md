@@ -1,5 +1,7 @@
 # Jason — Portfolio Demo
 
+Другой проект IS Dev Lab: [SalaryTracker](https://is27git.github.io/SalaryTracker-Portfolio-Demo/). Контакты автора — в подвале демонстрационной страницы.
+
 [Открыть интерактивное демо](https://is27git.github.io/Jason-Portfolio-Demo/) · [Видео V3 · 1:03](https://is27git.github.io/Jason-Portfolio-Demo/Jason-Portfolio-Demo-v3.mp4)
 
 ## Контрольная точка 18.12.2026
